@@ -22,7 +22,7 @@ function App() {
       formData.append("file", file);
 
       const response = await axios.post(
-        "http://127.0.0.1:8000/upload",
+        "https://lastmin-backend.onrender.com/upload",
         formData
       );
 
