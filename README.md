@@ -1,16 +1,61 @@
-# React + Vite
+# LastMin
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AI Powered Exam Preparation Platform for Students
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Frontend:
+https://lastmin-delta.vercel.app
 
-## React Compiler
+Backend:
+https://lastmin-backend.onrender.com
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+* Upload PDF files
+* Upload PPTX files
+* AI Generated Summary
+* Formula & Quick Revision Sheet
+* Important Questions
+* Exam Tomorrow Sheet
+* VIT-AP Expected Questions
+* Study Plan
+* Download Notes as TXT
+* Download Notes as PDF
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+### Frontend
+
+* React
+* Vite
+* Axios
+* CSS
+
+### Backend
+
+* FastAPI
+* Groq AI
+* PyMuPDF
+* python-pptx
+
+### Deployment
+
+* Vercel
+* Render
+
+## How It Works
+
+1. Upload a PDF or PPTX file
+2. Text is extracted from the file
+3. Groq AI analyzes the content
+4. Exam-oriented notes are generated
+5. Students can revise and download notes
+
+## Author
+
+G. Yaswanth
+
+B.Tech CSE (AIML)
+
+VIT-AP University
